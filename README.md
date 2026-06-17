@@ -1,16 +1,69 @@
-## Hi there 👋
+# Hi, I'm Kanishak Thakur 👋
 
-<!--
-**kanishak2004/Kanishak2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Software Engineer | iOS Developer | AI Enthusiast
 
-Here are some ideas to get you started:
+🎓 Final Year B.Tech Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📱 Former iOS Developer Intern @ ENIL (Radio Mirchi)
+
+💻 Solved 350+ LeetCode Problems
+
+🚀 Building Full Stack, Mobile and AI Applications
+
+---
+
+## Tech Stack
+
+### Languages
+Swift • JavaScript • Python • SQL • C++
+
+### Frontend
+React.js • HTML • CSS • Tailwind
+
+### Backend
+Node.js • Express.js
+
+### Database
+MongoDB • MySQL
+
+### Mobile
+UIKit • SwiftUI • XIB • MVVM
+
+### AI
+Prompt Engineering • LLM Applications
+
+---
+
+## Featured Projects
+
+### 🚗 Luxeride
+Full Stack Vehicle Rental Platform
+
+### 🛍 StyleKart
+E-Commerce Platform
+
+### 🎵 Gaana Clone
+Music Streaming Application using UIKit
+
+### 🤖 AI Resume Builder
+AI Powered Resume Generator
+
+---
+
+## Achievements
+
+🏆 360+ LeetCode Problems Solved
+
+🏆 64.44 % Acceptance Rate
+
+🏆 50+ Day Coding Streak
+
+---
+
+## Connect
+
+LinkedIn
+
+Email
+
+LeetCode
