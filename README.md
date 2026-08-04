@@ -1,6 +1,6 @@
 # Hi, I'm Kanishak Thakur 👋
 
-## Software Engineer | iOS Developer | AI Enthusiast
+## Software Engineer | iOS Developer | AI Enthusiast  | Data Analytics
 
 🎓 Final Year B.Tech Student
 
